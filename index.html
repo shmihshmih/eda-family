@@ -1,0 +1,42 @@
+﻿<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Скатерть • Домашние рецепты</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap bar">
+<a class="brand" href="./index.html"><svg viewBox="0 0 56 50" width="50" fill="currentColor"><path d="M7 23h42l-3 15q-1 6-8 6H18q-7 0-8-6zM5 19q2-7 23-7t23 7z"/><path d="M24 10q4-6 8 0M9 29Q0 24 2 31l8 3m37-5q9-5 7 2l-8 3" fill="none" stroke="currentColor" stroke-width="3"/><path fill="ivory" d="M28 38q-12-8-5-9 3 0 5 3 2-3 5-3 7 1-5 9"/></svg>Скатерть</a>
+<label id="search"><input type="search" placeholder="Найти рецепт" aria-label="Поиск по названию или продукту"></label>
+<button id="saved" aria-pressed="false"></button>
+</div></header>
+<main class="wrap">
+<section class="hero"><h1>Домашние рецепты</h1>
+<p>Простые блюда русской и татарской кухни с пошаговыми иллюстрациями</p></section>
+<section id="week" aria-label="Меню на неделю"></section>
+<details id="shopping">
+<summary>График покупок <span id="shopWeek"></span></summary>
+<div class="shop-body">
+<p>На каждый обед и ужин рассчитано по 4 порции каждого блюда. Вес примерный, без запаса на очистку. Для фасоли указан вес без жидкости.</p>
+<div id="trips" role="group" aria-label="Дни покупок"></div>
+<div class="shop-tools"><strong id="bought" aria-live="polite"></strong><button id="clearShop">Снять отметки</button></div>
+<p>В понедельник закупаем основу на неделю, в четверг и субботу пополняем запас свежих продуктов. Нажмите на продукт, чтобы увидеть рецепты, или на магазин, чтобы найти товар. Ассортимент зависит от адреса.</p>
+<div id="groceries"></div>
+</div>
+</details>
+<nav id="sections" aria-label="Категории блюд"></nav>
+<nav id="methods" aria-label="Способ приготовления"></nav>
+<div class="tools"><nav aria-label="Кухня"></nav>
+<label id="sort"><select aria-label="Сортировка"><option>По умолчанию</option><option>Сначала быстрые</option><option>По алфавиту</option></select></label></div>
+<div id="grid"></div>
+</main>
+<dialog aria-labelledby="name"></dialog>
+<script src="recipes.js"></script>
+<script src="menu.js"></script>
+<script src="collections.js"></script>
+<script src="week4.js"></script>
+<script src="more.js"></script>
+<script src="nutrition.js"></script>
+<script src="draw.js"></script>
+<script src="shopping.js"></script>
+<script src="app.js"></script>
+</html>

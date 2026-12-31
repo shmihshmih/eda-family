@@ -1,0 +1,5 @@
+﻿const fs=require('fs')
+const read=file=>fs.readFileSync(file,'utf8').trim()
+const css=read('style.css').replace('dishes.png','data:image/png;base64,'+fs.readFileSync('dishes.png').toString('base64'))
+const html=read('index.html').replace('<link rel="stylesheet" href="style.css">',()=>'<style>'+css+'</style>').replace(/<script src="([^"]+)"><\/script>/g,(_,file)=>'<script>'+read(file)+'</script>').replace('href="./index.html"','href=""')
+fs.writeFileSync('Скатерть.html',html)
